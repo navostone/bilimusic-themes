@@ -1,0 +1,22 @@
+{
+  "id": "navo.nocturne",
+  "author": "navo",
+  "name": "Nocturne 午夜蓝",
+  "description": "纯黑与中性灰的夜间配色，强调色为 iOS 蓝，适合 OLED 屏与暗光环境。配色参考 NaivG/bilimusic 的 Nocturne 主题。",
+  "category": "theme",
+  "keywords": [
+    "主题",
+    "配色",
+    "夜间",
+    "OLED",
+    "theme"
+  ],
+  "releases": [
+    {
+      "version": "1.0.1",
+      "changelog": [
+        "1.0.1：首个版本。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "format": "bmplugin/1",
+  "id": "navo.nord",
+  "version": "1.0.1",
+  "hostApiVersion": 1,
+  "minAppVersion": "0.5.0",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux",
+    "ios",
+    "android",
+    "car",
+    "harmony"
+  ],
+  "entry": null,
+  "permissions": [],
+  "contributes": {
+    "themes": [
+      {
+        "id": "nord",
+        "title": "Nord 极地蓝",
+        "entry": "themes/nord.json"
+      }
+    ]
+  }
+}

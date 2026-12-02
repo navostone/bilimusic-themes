@@ -1,0 +1,22 @@
+{
+  "id": "navo.nord",
+  "author": "navo",
+  "name": "Nord 极地蓝",
+  "description": "以 Nord 极地调色板为基准的冷色配色，浅色雪暴白、深色极夜蓝。配色基于 Arctic Ice Studio 的 Nord 调色板（MIT），经 NaivG/bilimusic 主题移植。",
+  "category": "theme",
+  "keywords": [
+    "主题",
+    "配色",
+    "Nord",
+    "冷色",
+    "theme"
+  ],
+  "releases": [
+    {
+      "version": "1.0.1",
+      "changelog": [
+        "1.0.1：首个版本。"
+      ]
+    }
+  ]
+}

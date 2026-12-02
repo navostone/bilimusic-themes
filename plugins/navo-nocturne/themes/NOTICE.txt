@@ -1,0 +1,3 @@
+This file is part of a navo.theme plugin. 
+
+Nocturne skin: palette adapted from the Nocturne theme in NaivG/bilimusic (AGPL-3.0). Only colour values were used; no source code was copied.

@@ -1,0 +1,21 @@
+{
+  "id": "navo.verdant",
+  "author": "navo",
+  "name": "Verdant 苔原绿",
+  "description": "苔绿纸感底色配森林绿强调，安静耐看的浅色/深色配色。配色参考 NaivG/bilimusic 的 Verdant 主题。",
+  "category": "theme",
+  "keywords": [
+    "主题",
+    "配色",
+    "绿色",
+    "theme"
+  ],
+  "releases": [
+    {
+      "version": "1.0.1",
+      "changelog": [
+        "1.0.1：首个版本。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+This file is part of a navo.theme plugin. 
+
+Gruvbox skin: palette adapted from the Gruvbox theme in NaivG/bilimusic (AGPL-3.0). Gruvbox is by Pavel Pertsev, MIT License (Copyright (c) 2018 Pavel Pertsev). Only colour values were used.

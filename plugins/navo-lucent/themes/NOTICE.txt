@@ -1,0 +1,3 @@
+This file is part of a navo.theme plugin. 
+
+Lucent skin: original iOS-style warm-grey palette by navo. No third-party palette used.

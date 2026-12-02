@@ -1,0 +1,21 @@
+{
+  "id": "navo.solarized",
+  "author": "navo",
+  "name": "Solarized 日光",
+  "description": "Solarized 日光配色：暖米纸底与深青蓝夜色。配色基于 Ethan Schoonover 的 Solarized（MIT），经 NaivG/bilimusic 主题移植。",
+  "category": "theme",
+  "keywords": [
+    "主题",
+    "配色",
+    "Solarized",
+    "theme"
+  ],
+  "releases": [
+    {
+      "version": "1.0.1",
+      "changelog": [
+        "1.0.1：首个版本。"
+      ]
+    }
+  ]
+}

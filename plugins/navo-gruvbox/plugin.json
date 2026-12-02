@@ -1,0 +1,22 @@
+{
+  "id": "navo.gruvbox",
+  "author": "navo",
+  "name": "Gruvbox 复古暖",
+  "description": "复古暖色：米黄底配砖橙，深色为暖褐夜色。配色基于 Pavel Pertsev 的 Gruvbox（MIT），经 NaivG/bilimusic 主题移植。",
+  "category": "theme",
+  "keywords": [
+    "主题",
+    "配色",
+    "Gruvbox",
+    "暖色",
+    "theme"
+  ],
+  "releases": [
+    {
+      "version": "1.0.1",
+      "changelog": [
+        "1.0.1：首个版本。"
+      ]
+    }
+  ]
+}

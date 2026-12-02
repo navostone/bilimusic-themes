@@ -1,0 +1,23 @@
+{
+  "id": "navo.lucent",
+  "author": "navo",
+  "name": "Lucent 湖水青",
+  "description": "iOS 暖灰底配湖水青强调色的浅色/深色两套配色，界面接近原生 iOS 观感。配色参考 NaivG/bilimusic 的 Lucent 主题。",
+  "category": "theme",
+  "keywords": [
+    "主题",
+    "配色",
+    "iOS",
+    "浅色",
+    "深色",
+    "theme"
+  ],
+  "releases": [
+    {
+      "version": "1.0.1",
+      "changelog": [
+        "1.0.1：首个版本。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+This file is part of a navo.theme plugin. 
+
+Solarized skin: palette adapted from the Solarized theme in NaivG/bilimusic (AGPL-3.0). Solarized is by Ethan Schoonover, MIT License (Copyright (c) 2011 Ethan Schoonover). Only colour values were used.
