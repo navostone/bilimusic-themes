@@ -1,0 +1,407 @@
+{
+  "schema": 1,
+  "surface": "player",
+  "capabilities": [
+    "visual.layout"
+  ],
+  "root": {
+    "type": "column",
+    "id": "komi.stage",
+    "gap": "small",
+    "padding": "medium",
+    "children": [
+      {
+        "type": "row",
+        "id": "komi.header",
+        "gap": "small",
+        "align": "center",
+        "children": [
+          {
+            "type": "region",
+            "id": "player.back",
+            "accept": "control"
+          },
+          {
+            "type": "region",
+            "id": "player.title",
+            "accept": "title",
+            "grow": 1
+          },
+          {
+            "type": "region",
+            "id": "player.favorite",
+            "accept": "control"
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "id": "komi.stage_body",
+        "gap": "small",
+        "grow": 1,
+        "children": [
+          {
+            "type": "region",
+            "id": "player.cover",
+            "accept": "artwork",
+            "optional": true
+          },
+          {
+            "type": "region",
+            "id": "player.lyrics",
+            "accept": "text.line",
+            "grow": 1,
+            "minHeight": 120
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "id": "komi.controls",
+        "gap": "small",
+        "children": [
+          {
+            "type": "region",
+            "id": "player.progress",
+            "accept": "progress"
+          },
+          {
+            "type": "row",
+            "id": "komi.transport_row",
+            "gap": "small",
+            "align": "center",
+            "justify": "center",
+            "children": [
+              {
+                "type": "region",
+                "id": "player.mode",
+                "accept": "control",
+                "optional": true
+              },
+              {
+                "type": "region",
+                "id": "player.transport",
+                "accept": "control"
+              },
+              {
+                "type": "region",
+                "id": "player.lyrics_toggle",
+                "accept": "control",
+                "optional": true
+              },
+              {
+                "type": "region",
+                "id": "player.queue",
+                "accept": "control"
+              }
+            ]
+          },
+          {
+            "type": "region",
+            "id": "player.volume",
+            "accept": "control",
+            "grow": 1
+          }
+        ]
+      }
+    ]
+  },
+  "presentation": {
+    "rules": [
+      {
+        "part": "surface",
+        "set": {
+          "background": "var(--layout-face)"
+        }
+      },
+      {
+        "node": "komi.stage",
+        "part": "node",
+        "set": {
+          "padding": "16px",
+          "gap": "10px",
+          "background": "linear-gradient(180deg, var(--layout-face), var(--layout-face-alt))",
+          "border": "3px solid var(--layout-ink)",
+          "border-radius": "0",
+          "box-shadow": "inset 0 0 0 1px var(--layout-accent-soft)",
+          "color": "var(--layout-ink)"
+        }
+      },
+      {
+        "node": "komi.header",
+        "part": "node",
+        "set": {
+          "padding": "4px 2px 10px",
+          "gap": "8px",
+          "align-items": "center",
+          "border-bottom": "3px solid var(--layout-ink)"
+        }
+      },
+      {
+        "node": "komi.stage_body",
+        "part": "node",
+        "set": {
+          "padding": "6px 0",
+          "gap": "10px"
+        }
+      },
+      {
+        "node": "komi.controls",
+        "part": "node",
+        "set": {
+          "padding": "10px",
+          "gap": "8px",
+          "background": "var(--layout-face-alt)",
+          "border": "3px solid var(--layout-ink)",
+          "border-radius": "0",
+          "box-shadow": "4px 4px 0px var(--layout-ink)"
+        }
+      },
+      {
+        "node": "komi.transport_row",
+        "part": "node",
+        "set": {
+          "width": "100%",
+          "gap": "4px",
+          "flex-wrap": "nowrap",
+          "align-items": "center",
+          "justify-content": "center"
+        }
+      },
+      {
+        "node": "player.mode",
+        "part": "node",
+        "set": {
+          "flex": "0 0 auto"
+        }
+      },
+      {
+        "node": "player.transport",
+        "part": "node",
+        "set": {
+          "flex": "0 0 auto"
+        }
+      },
+      {
+        "node": "player.lyrics_toggle",
+        "part": "node",
+        "set": {
+          "flex": "0 0 auto"
+        }
+      },
+      {
+        "node": "player.queue",
+        "part": "node",
+        "set": {
+          "flex": "0 0 auto"
+        }
+      },
+      {
+        "part": "heading",
+        "set": {
+          "letter-spacing": "0.02em",
+          "font-weight": "800",
+          "color": "var(--layout-ink)"
+        }
+      },
+      {
+        "part": "heading.primary",
+        "set": {
+          "font-size": "var(--text-14)",
+          "line-height": "1.2"
+        }
+      },
+      {
+        "part": "heading.secondary",
+        "set": {
+          "font-size": "11px",
+          "opacity": "0.72"
+        }
+      },
+      {
+        "part": "track",
+        "set": {
+          "align-items": "flex-start",
+          "gap": "4px",
+          "padding": "4px 2px",
+          "text-align": "left"
+        }
+      },
+      {
+        "part": "track.title",
+        "set": {
+          "font-size": "var(--text-15)",
+          "line-height": "1.2",
+          "text-wrap": "balance",
+          "color": "var(--layout-ink)"
+        }
+      },
+      {
+        "part": "track.field",
+        "set": {
+          "overflow": "hidden",
+          "white-space": "nowrap",
+          "text-overflow": "ellipsis"
+        }
+      },
+      {
+        "part": "art",
+        "set": {
+          "border": "3px solid var(--layout-ink)",
+          "border-radius": "0",
+          "box-shadow": "5px 5px 0px var(--layout-ink)"
+        }
+      },
+      {
+        "part": "lyrics.line",
+        "set": {
+          "font-size": "16px",
+          "line-height": "1.4",
+          "color": "var(--layout-ink)"
+        }
+      },
+      {
+        "part": "lyrics.current",
+        "set": {
+          "font-weight": "700",
+          "opacity": "1"
+        }
+      },
+      {
+        "part": "lyrics.inactive",
+        "set": {
+          "opacity": "0.55"
+        }
+      },
+      {
+        "part": "queue",
+        "set": {
+          "flex-direction": "column",
+          "justify-content": "center",
+          "gap": "2px"
+        }
+      },
+      {
+        "part": "queue.row",
+        "set": {
+          "background": "var(--layout-face)",
+          "color": "var(--layout-ink)",
+          "border-bottom": "1px solid var(--layout-ink)",
+          "border-radius": "0",
+          "padding": "4px 8px",
+          "box-shadow": "none"
+        }
+      },
+      {
+        "part": "queue.selected",
+        "set": {
+          "background": "var(--layout-accent-soft)",
+          "color": "var(--layout-ink)",
+          "box-shadow": "inset 3px 0px 0px var(--layout-ink)"
+        }
+      },
+      {
+        "part": "progress",
+        "set": {
+          "--cyan": "var(--layout-ink)",
+          "color": "var(--layout-ink)"
+        }
+      },
+      {
+        "part": "progress.time",
+        "set": {
+          "font-size": "var(--text-12)",
+          "color": "var(--layout-ink)"
+        }
+      },
+      {
+        "part": "progress.duration",
+        "set": {
+          "font-size": "var(--text-12)",
+          "color": "var(--layout-ink)"
+        }
+      },
+      {
+        "part": "control",
+        "set": {
+          "border": "2px solid var(--layout-ink)",
+          "border-radius": "0",
+          "background": "var(--layout-face)",
+          "color": "var(--layout-ink)",
+          "box-shadow": "2px 2px 0px var(--layout-ink)",
+          "margin": "0 1px",
+          "width": "36px",
+          "min-width": "36px",
+          "height": "36px",
+          "min-height": "36px",
+          "padding": "0"
+        }
+      },
+      {
+        "part": "transport",
+        "set": {
+          "width": "auto",
+          "flex-wrap": "nowrap",
+          "justify-content": "center"
+        }
+      },
+      {
+        "part": "control.pressed",
+        "set": {
+          "background": "var(--layout-accent-soft)",
+          "box-shadow": "inset 2px 2px 0px var(--layout-ink)",
+          "transform": "scale(0.96)"
+        }
+      },
+      {
+        "part": "playPause",
+        "set": {
+          "width": "42px",
+          "min-width": "42px",
+          "height": "42px",
+          "min-height": "42px",
+          "flex": "none",
+          "background": "var(--layout-accent)",
+          "color": "var(--layout-face)",
+          "border": "2px solid var(--layout-ink)",
+          "border-radius": "0",
+          "box-shadow": "4px 4px 0px var(--layout-ink)"
+        }
+      },
+      {
+        "part": "previous",
+        "set": {
+          "width": "36px",
+          "min-width": "36px",
+          "height": "36px",
+          "min-height": "36px",
+          "background": "var(--layout-face)",
+          "color": "var(--layout-ink)",
+          "border": "2px solid var(--layout-ink)",
+          "border-radius": "0",
+          "box-shadow": "2px 2px 0px var(--layout-ink)"
+        }
+      },
+      {
+        "part": "next",
+        "set": {
+          "width": "36px",
+          "min-width": "36px",
+          "height": "36px",
+          "min-height": "36px",
+          "background": "var(--layout-face)",
+          "color": "var(--layout-ink)",
+          "border": "2px solid var(--layout-ink)",
+          "border-radius": "0",
+          "box-shadow": "2px 2px 0px var(--layout-ink)"
+        }
+      },
+      {
+        "part": "favorite",
+        "set": {
+          "color": "var(--layout-accent)"
+        }
+      }
+    ]
+  }
+}

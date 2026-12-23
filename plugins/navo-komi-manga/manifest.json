@@ -1,0 +1,32 @@
+{
+  "format": "bmplugin/1",
+  "id": "navo.komi-manga",
+  "version": "0.4.4",
+  "hostApiVersion": 1,
+  "minAppVersion": "0.6.4",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux",
+    "ios",
+    "android",
+    "car",
+    "harmony"
+  ],
+  "entry": null,
+  "permissions": [],
+  "contributes": {
+    "themes": [
+      {
+        "id": "komi-manga",
+        "title": "Komi Manga · 纸墨",
+        "entry": "themes/manga.json"
+      },
+      {
+        "id": "komi-manga-neon",
+        "title": "Komi Manga · 霓虹墨",
+        "entry": "themes/manga-neon.json"
+      }
+    ]
+  }
+}

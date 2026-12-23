@@ -1,0 +1,34 @@
+{
+  "format": "bmplugin/1",
+  "id": "navo.komi-manga-player",
+  "version": "0.1.2",
+  "hostApiVersion": 2,
+  "minAppVersion": "0.6.3",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux",
+    "ios",
+    "android",
+    "car",
+    "harmony"
+  ],
+  "entry": null,
+  "permissions": [],
+  "contributes": {
+    "layouts": [
+      {
+        "id": "komi-player",
+        "title": "Komi Manga · 播放页",
+        "entry": "layouts/komi-player.json"
+      }
+    ],
+    "presets": [
+      {
+        "id": "komi-player",
+        "title": "Komi Manga · 纸墨舞台",
+        "entry": "presets/komi-player.json"
+      }
+    ]
+  }
+}

@@ -21,3 +21,7 @@ Colour values adapted from the Gruvbox theme as ported in NaivG/bilimusic. Gruvb
 ## Solarized
 
 Colour values adapted from the Solarized theme as ported in NaivG/bilimusic. Solarized is by Ethan Schoonover, MIT License, Copyright (c) 2011 Ethan Schoonover.
+
+## Komi Manga preview
+
+The Komi Manga theme, icon and player plugins are original work for this repository. The theme package includes the Anton font by The Anton Project Authors, licensed under the SIL Open Font License 1.1; the license text ships as `assets/OFL.txt` inside the theme package and at `plugins/navo-komi-manga/assets/OFL.txt`. The icon package includes original hand-drawn icons and icons derived from Lucide; the Lucide license and attribution ship inside the package as `icons/LICENSE.txt`.

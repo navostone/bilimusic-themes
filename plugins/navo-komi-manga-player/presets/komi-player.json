@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "layout": "navo.komi-manga-player/layouts/komi-player",
+  "capabilities": [
+    "visual.presets"
+  ]
+}

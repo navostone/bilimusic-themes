@@ -1,0 +1,102 @@
+Komi Manga · 墨线 — 图标主题许可与归属声明
+=================================================
+
+插件包：navo.komi-manga-icons（图标主题 id: komi-manga-icons）
+入口文档：themes/komi-icons.json（format: vector-v1，152 个语义槽位）
+原型归属：BiliMusic Desktop 主题原型 navo.komi-manga（Komi Store Manga / 墨线风格）
+生成脚本：scripts/build-icons.mjs（零第三方依赖；确定性输出）
+
+一、原创手绘图标（Komi Manga 自有资产）
+-------------------------------------------------
+本主题中以下 91 个槽位由 navo.komi-manga 原型为本图标主题专门手绘，
+使用统一的 24×24 网格、方形端头、miter 直角连接与粗墨线（默认 strokeWidth 2.4），
+并包含经设计的实心（filled）激活态替代路径：
+
+album, arrow-down, arrow-left, arrow-right, arrow-up, bookmark, bookmark-plus, calendar-days,
+check, chevron-down, chevron-left, chevron-right, chevron-up, circle-alert, circle-check, clock,
+columns2, disc, download, eye, eye-off, filter, folder, folder-heart, folder-input, folder-open,
+folder-output, folder-pattern-1, folder-pattern-2, folder-pattern-3, folder-pattern-4,
+folder-pattern-5, folder-pattern-6, folder-pattern-7, folder-pattern-8, folder-plus,
+grip-horizontal, grip-vertical, headphones, heart, home, image, image-plus, library, list-checks,
+list-music, list-ordered, list-plus, list-tree, list-video, lock, log-in, log-out, menu, minus,
+moon, more-horizontal, more-vertical, music, palette, pause, pencil, play, plus, qr-code, refresh,
+repeat, repeat-1, search, send, settings, share, shield-check, shuffle, skip-back, skip-forward,
+sliders, sparkles, square, square-check, star, sun, theme-system, trash, unlock, user, user-minus,
+user-plus, volume, volume-x, x
+
+版权与授权：上述手绘图标为 navo.komi-manga 原型的原创作品，
+版权归 navo.komi-manga 原型作者所有。它们随本图标主题插件及其源码一并分发，
+可在本插件及其衍生分发的范围内自由使用、复制、修改与再分发（保留本声明即可）。
+
+其中 folder-pattern-1..8 的几何语义与分类（棋格 / 双环 / 斜纹 / 花瓣 / 风车 / 阶梯 / 折纸 / 拼块）
+参考宿主 BiliMusic 0.6.x 的 CreatorFolderArtwork.tsx 重绘为 Komi 墨线风格；
+theme-system 的“太阳 + 月牙”构图参考宿主 ThemeSystemIcon.tsx 重新绘制。
+它们未直接复制宿主实现代码，但语义与原型归属同上。
+
+二、由 Lucide 转换的图标
+-------------------------------------------------
+以下 61 个槽位基于 lucide-react v0.544.0（Lucide Contributors，ISC 许可；
+部分源自 Feather，MIT 许可）的图标几何，由 scripts/build-icons.mjs 自动转换为
+纯 SVG path（line→M/L，rect→直角 M/H/V/Z，circle/ellipse→弧，polyline/polygon→M/L/Z），
+并统一套用本主题的 stroke 默认值与直角/方形端头约束：
+
+activity, arrow-down-to-line, arrow-down-up, arrow-up-circle, arrow-up-down,
+arrow-up-from-line, arrow-up-right, audio-lines, captions, chart-no-axes-column,
+chart-no-axes-column-increasing, clipboard-paste, cloud, copy, expand, external-link,
+file-audio, file-text, flame, folder-sync, gauge, globe, hard-drive, history, info, keyboard,
+languages, layers, link2, loader, locate-fixed, maximize, message-circle, message-square-plus,
+message-square-text, minimize, monitor, monitor-play, move, panel-bottom-close,
+picture-in-picture, power, puzzle, radio, rotate-ccw, rotate-cw, scan-search, search-x,
+settings2, shapes, smartphone, smile, timer, triangle-alert, tv, tv-minimal-play, type, unlink2,
+wand-sparkles, waves, zap
+
+Lucide / Feather 许可全文如下（随附以满足其版权声明保留条件）：
+
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2023 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2025.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The MIT License (MIT) (for portions derived from Feather)
+
+Copyright (c) 2013-2023 Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+三、颜色与生成说明
+-------------------------------------------------
+- themes/komi-icons.json 中全部填充/描边颜色仅使用 currentColor 或 none，
+  不包含固定 hex 颜色，因此可随宿主主题（明/暗）自动适配。
+- 重新生成：在插件根目录运行 `node scripts/build-icons.mjs`；
+  默认读取 /home/navo/bm-build-062/node_modules/lucide-react（v0.544.0），
+  可用环境变量 LUCIDE_REACT_DIR 指定其他 lucide-react 安装目录。
+  输出为确定性结果（相同源码与 Lucide 版本逐字节一致）。
