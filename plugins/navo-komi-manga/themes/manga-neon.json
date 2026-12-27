@@ -2,13 +2,13 @@
   "light": {
     "background": "#F4F0FF",
     "surface": "#FFFDF5",
-    "surfaceRaised": "#FFE45C",
+    "surfaceRaised": "#B8FFDA",
     "textPrimary": "#170A3B",
     "textMuted": "#5B4B8A",
     "border": "#170A3B",
     "accent": "#FF2E93",
     "accentForeground": "#FFFFFF",
-    "selection": "#B8FFDA",
+    "selection": "#D8FFEC",
     "focus": "#00A6FF",
     "danger": "#D1003A",
     "warning": "#9A4D00",
@@ -185,7 +185,7 @@
       "part": "button",
       "variant": "ghost",
       "declarations": {
-        "border": "3px dotted var(--theme-border)",
+        "border": "0px solid transparent",
         "border-radius": "12px",
         "background-color": "transparent",
         "color": "var(--theme-text)"
@@ -203,14 +203,14 @@
     },
     {
       "part": "button",
-      "variant": "plain",
+      "variant": "tab",
       "declarations": {
         "border-radius": "10px"
       }
     },
     {
       "part": "button",
-      "variant": "plain",
+      "variant": "tab",
       "states": [
         "hover"
       ],
@@ -221,7 +221,35 @@
     },
     {
       "part": "button",
-      "variant": "plain",
+      "variant": "tab",
+      "states": [
+        "active"
+      ],
+      "declarations": {
+        "transform": "scale(0.98)"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "playback",
+      "declarations": {
+        "border-radius": "10px"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "playback",
+      "states": [
+        "hover"
+      ],
+      "declarations": {
+        "transform": "none",
+        "box-shadow": "none"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "playback",
       "states": [
         "active"
       ],
@@ -261,8 +289,8 @@
       "part": "cover",
       "variant": "artwork",
       "declarations": {
-        "border-radius": "18px",
-        "border": "3px solid var(--theme-accent)"
+        "border-radius": "0px",
+        "border": "0px solid transparent"
       }
     },
     {
@@ -366,8 +394,7 @@
       ],
       "declarations": {
         "background-color": "var(--theme-background)",
-        "color": "var(--theme-text-muted)",
-        "border-color": "var(--theme-border)"
+        "color": "var(--theme-text-muted)"
       }
     },
     {
@@ -384,7 +411,17 @@
     },
     {
       "part": "button",
-      "variant": "plain",
+      "variant": "tab",
+      "states": [
+        "disabled"
+      ],
+      "declarations": {
+        "color": "var(--theme-text-muted)"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "playback",
       "states": [
         "disabled"
       ],
@@ -400,13 +437,23 @@
       ],
       "declarations": {
         "background-color": "var(--theme-brand)",
-        "color": "var(--theme-on-brand)",
-        "border-color": "var(--theme-border)"
+        "color": "var(--theme-on-brand)"
       }
     },
     {
       "part": "button",
-      "variant": "plain",
+      "variant": "tab",
+      "states": [
+        "pressed"
+      ],
+      "declarations": {
+        "background-color": "transparent",
+        "color": "var(--theme-text)"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "playback",
       "states": [
         "pressed"
       ],
@@ -441,8 +488,182 @@
       "part": "cover",
       "variant": "thumbnail",
       "declarations": {
+        "border-radius": "0px",
+        "border": "0px solid transparent"
+      }
+    },
+    {
+      "part": "cover-frame",
+      "declarations": {
+        "border": "4px solid var(--theme-border)",
+        "border-radius": "24px",
+        "box-shadow": "8px 8px 0px 0px var(--theme-shadow)"
+      }
+    },
+    {
+      "part": "cover-frame",
+      "variant": "dock",
+      "declarations": {
+        "box-shadow": "2px 2px 0px 0px var(--theme-shadow)"
+      }
+    },
+    {
+      "part": "track-row",
+      "declarations": {
+        "background-color": "transparent",
+        "border": "0px solid transparent",
+        "border-radius": "0px"
+      }
+    },
+    {
+      "part": "track-row",
+      "states": [
+        "current"
+      ],
+      "declarations": {
+        "background-color": "var(--theme-selection)"
+      }
+    },
+    {
+      "part": "track-row",
+      "states": [
+        "selected"
+      ],
+      "declarations": {
+        "background-color": "var(--theme-surface-raised)"
+      }
+    },
+    {
+      "part": "card",
+      "variant": "item",
+      "states": [
+        "selected"
+      ],
+      "declarations": {
+        "background-color": "var(--theme-selection)",
+        "border-color": "var(--theme-accent)",
+        "box-shadow": "4px 4px 0px 0px var(--theme-shadow)"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "toolbar",
+      "declarations": {
+        "border": "3px solid var(--theme-border)",
         "border-radius": "12px",
-        "border": "2px solid var(--theme-border)"
+        "background-color": "var(--theme-surface)",
+        "color": "var(--theme-text)",
+        "box-shadow": "3px 3px 0px 0px var(--theme-shadow)"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "toolbar",
+      "states": [
+        "hover"
+      ],
+      "declarations": {
+        "background-color": "var(--theme-surface-raised)"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "toolbar",
+      "states": [
+        "active"
+      ],
+      "declarations": {
+        "transform": "translate(3px, 3px)",
+        "box-shadow": "0px 0px 0px 0px var(--theme-shadow)"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "toolbar",
+      "states": [
+        "disabled"
+      ],
+      "declarations": {
+        "background-color": "var(--theme-surface)",
+        "color": "var(--theme-text-muted)",
+        "border-color": "var(--theme-border)",
+        "box-shadow": "none"
+      }
+    },
+    {
+      "part": "button",
+      "variant": "tab",
+      "states": [
+        "selected"
+      ],
+      "declarations": {
+        "background-color": "var(--theme-accent)",
+        "color": "var(--theme-on-accent)"
+      }
+    },
+    {
+      "part": "card",
+      "variant": "collection",
+      "declarations": {
+        "border": "4px solid var(--theme-border)",
+        "border-radius": "24px",
+        "background-color": "var(--theme-surface)",
+        "box-shadow": "8px 8px 0px 0px var(--theme-shadow)"
+      }
+    },
+    {
+      "part": "tabs",
+      "variant": "segmented",
+      "declarations": {
+        "border": "3px solid var(--theme-border)",
+        "border-radius": "20px",
+        "box-shadow": "6px 6px 0px 0px var(--theme-shadow)",
+        "background": "var(--theme-surface)"
+      }
+    },
+    {
+      "part": "tabs",
+      "variant": "line",
+      "declarations": {
+        "border": "0px solid transparent",
+        "border-radius": "0px",
+        "box-shadow": "inset 0 -3px 0 0 var(--theme-accent)",
+        "background": "transparent"
+      }
+    },
+    {
+      "part": "sidebar",
+      "variant": "rail",
+      "declarations": {
+        "background-color": "var(--theme-background)",
+        "border-radius": "0px"
+      }
+    },
+    {
+      "part": "sidebar",
+      "variant": "library",
+      "declarations": {
+        "background-color": "var(--theme-background)",
+        "border-radius": "0px"
+      }
+    },
+    {
+      "part": "sidebar",
+      "variant": "queue",
+      "declarations": {
+        "background-color": "var(--theme-surface-raised)",
+        "border-radius": "0px",
+        "box-shadow": "inset 0 0 0 3px var(--theme-border)"
+      }
+    },
+    {
+      "part": "titlebar",
+      "variant": "desktop",
+      "declarations": {
+        "background-color": "var(--theme-background)",
+        "color": "var(--theme-text)",
+        "border-radius": "0px",
+        "box-shadow": "inset 0 -3px 0 0 var(--theme-border)"
       }
     }
   ],

@@ -2,7 +2,7 @@
   "id": "navo.komi-manga",
   "author": "navo",
   "name": "Komi Manga 纸墨",
-  "description": "Komi Store Manga 风格的纸墨主题包：包含「纸墨」「霓虹墨」两套主题，各含浅色与深色配色，带网格背景与 Anton 标题字体。当前为预览版，仍在继续打磨，后续会调整细节；需 BiliMusic 0.6.4 及以上。",
+  "description": "Komi Store Manga 风格的纸墨主题包：包含「纸墨」「霓虹墨」两套主题，各含浅色与深色配色，带网格背景与 Anton 标题字体。当前为预览版，仍在继续打磨，后续会调整细节；需 BiliMusic 0.6.5 及以上。",
   "category": "theme",
   "keywords": [
     "Komi",
@@ -12,6 +12,14 @@
     "漫画"
   ],
   "releases": [
+    {
+      "version": "0.4.18",
+      "changelog": [
+        "0.4.18：适配 BiliMusic 0.6.5 的公开主题部件（cover-frame、track-row、button[playback]、button[icon]、card[collection]、tabs、sidebar、titlebar、button[tab]、button[toolbar] 等），需 BiliMusic 0.6.5 及以上。",
+        "纸墨主题：分段页签按钮改为 2px 方框并加 2px 阴影，按压时高亮被按压按钮、修复整栏背景高亮；歌单卡片保留 2px 外框并去阴影；底栏播放按钮与封面采用 2px 边框/内描边和阴影。",
+        "主操作、工具栏与多选按钮阴影统一为 2px；底栏长方形封面修复左右留白。只调整颜色、背景、边框与阴影，不改动宿主布局。"
+      ]
+    },
     {
       "version": "0.4.4",
       "changelog": [
